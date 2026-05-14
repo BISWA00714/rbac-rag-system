@@ -1,0 +1,28 @@
+CONFIDENTIAL — Finance Department
+Annual Budget Report FY2025
+
+Executive Summary:
+Total approved budget for FY2025 is $48.7 million, representing a 6.2% increase over FY2024. The allocation reflects strategic investments in digital transformation, workforce expansion, and infrastructure modernization.
+
+Departmental Allocations:
+- Engineering: $18.4M (37.8%) — Includes $4.2M for cloud migration and $2.1M for AI/ML initiatives.
+- Sales & Marketing: $11.3M (23.2%) — Digital advertising budget increased by 18% to $3.8M. Trade show budget reduced by 12%.
+- Operations: $8.9M (18.3%) — Warehouse automation project allocated $2.6M. Logistics optimization: $1.4M.
+- Human Resources: $4.7M (9.7%) — New HRIS implementation: $1.2M. Employee development programs: $800K.
+- Legal & Compliance: $3.1M (6.4%) — Regulatory compliance technology: $650K. Outside counsel budget: $1.8M.
+- General & Administrative: $2.3M (4.7%) — Office renovation: $900K. IT infrastructure: $750K.
+
+Capital Expenditure Highlights:
+1. Data Center Expansion (Phase 2): $3.4M — Expected completion Q3 2025. Adds 40% compute capacity.
+2. ERP System Upgrade: $2.8M — Migration from SAP ECC to S/4HANA. Go-live planned for September 2025.
+3. Fleet Modernization: $1.6M — Replacement of 45 delivery vehicles with hybrid models.
+
+Risk Factors:
+- Currency fluctuation exposure estimated at $1.2M (EUR/USD hedge coverage at 78%).
+- Supply chain cost inflation projected at 4.3% may require mid-year budget revision.
+- Contingency reserve: $2.4M (4.9% of total budget).
+
+Approval Chain:
+Prepared by: Sarah Chen, VP Finance
+Reviewed by: Michael Torres, CFO
+Approved by: Board of Directors, January 15, 2025

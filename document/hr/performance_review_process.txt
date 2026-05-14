@@ -1,0 +1,68 @@
+INTERNAL — Human Resources Department
+Performance Review Process and Guidelines
+Effective Date: January 1, 2025
+
+1. OVERVIEW
+Acme Corporation conducts formal performance reviews biannually to evaluate employee contributions, provide feedback, and align individual goals with company objectives.
+
+2. REVIEW CYCLE
+
+2.1 Mid-Year Review (July)
+- Focus: Progress check on annual goals, course correction
+- Format: 30-minute 1:1 between employee and direct manager
+- Written self-assessment required (due by June 15)
+- Manager feedback documented in Workday by July 31
+
+2.2 Annual Review (January)
+- Focus: Comprehensive evaluation, compensation discussion, goal setting for new year
+- Format: 60-minute 1:1 between employee and direct manager
+- Inputs: Self-assessment, peer feedback (minimum 3 peers), manager assessment
+- Calibration sessions held at department level before final ratings communicated
+
+3. RATING SCALE
+
+5 — Exceptional: Consistently exceeds expectations; role model for the organization
+4 — Exceeds Expectations: Frequently delivers above and beyond requirements
+3 — Meets Expectations: Reliably delivers quality work aligned with role requirements
+2 — Needs Improvement: Inconsistently meets expectations; development plan required
+1 — Unsatisfactory: Fails to meet minimum requirements; performance improvement plan (PIP) initiated
+
+4. GOAL SETTING (OKR FRAMEWORK)
+- Each employee sets 3-5 Objectives with 2-3 Key Results per objective
+- Goals must be SMART: Specific, Measurable, Achievable, Relevant, Time-bound
+- Goals entered in Workday by February 15 each year
+- Quarterly check-ins with manager recommended
+
+5. PEER FEEDBACK (360 REVIEW)
+- Employees select 3-5 peers for feedback during annual review
+- Manager may add additional reviewers
+- Feedback is anonymous and covers: collaboration, communication, technical skills, leadership
+- Peer feedback is one input among several; it does not solely determine the rating
+
+6. COMPENSATION IMPACT
+- Annual merit increases based on performance rating:
+  Rating 5: 8-12% increase
+  Rating 4: 5-8% increase
+  Rating 3: 2-4% increase
+  Rating 2: 0% increase; development plan required
+  Rating 1: 0% increase; PIP initiated
+- Promotion eligibility requires minimum rating of 4 in most recent review
+- Bonus pool allocation weighted by individual and team performance
+
+7. PERFORMANCE IMPROVEMENT PLAN (PIP)
+- Initiated for employees receiving rating of 1 or consecutive ratings of 2
+- Duration: 60-90 days with clearly defined improvement goals
+- Weekly check-ins with manager required
+- Successful completion returns employee to standard review cycle
+- Failure to meet PIP goals may result in termination
+
+8. EMPLOYEE RECORDS
+- user_id: EMP001 — Rajesh Kumar, Software Engineer, Engineering
+- user_id: EMP002 — Sarah Johnson, Marketing Manager, Sales & Marketing
+- user_id: EMP003 — Michael Chen, Financial Analyst, Finance
+- user_id: EMP004 — Emily Davis, Legal Counsel, Legal
+
+Note: Individual performance records are confidential and accessible only to the employee, their direct manager, and HR.
+
+Policy Owner: Human Resources Department
+Approved by: Karen Mitchell, VP of Human Resources

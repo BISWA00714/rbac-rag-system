@@ -1,0 +1,48 @@
+INTERNAL — Finance Department
+Corporate Expense Reimbursement Policy v3.1
+Effective Date: March 1, 2025
+
+1. Purpose
+This policy establishes guidelines for business expense reimbursement to ensure consistent, fair, and compliant handling of employee expenditures incurred on behalf of the company.
+
+2. Scope
+Applies to all full-time and part-time employees, contractors, and temporary staff authorized to incur business expenses.
+
+3. Expense Categories and Limits
+
+3.1 Travel — Domestic
+- Airfare: Economy class for flights under 4 hours; premium economy for flights over 4 hours. Must be booked at least 14 days in advance.
+- Lodging: Up to $225/night (Tier 1 cities: NYC, SF, LA, DC — up to $325/night). Government rate preferred.
+- Ground Transportation: Rideshare/taxi up to $75/day. Rental car requires pre-approval for trips exceeding 3 days.
+- Per Diem (meals): $65/day domestic, supported by itemized receipts.
+
+3.2 Travel — International
+- Airfare: Business class permitted for flights over 6 hours with VP-level approval.
+- Lodging: Country-specific limits published quarterly by Finance.
+- Per Diem: Per U.S. State Department rates for the destination country.
+
+3.3 Client Entertainment
+- Meals: Up to $150/person with prior manager approval. Attendee list and business purpose required.
+- Events/Gifts: Up to $250/client/year. Gifts to government officials prohibited per FCPA guidelines.
+
+3.4 Office Supplies & Equipment
+- Purchases under $100: No pre-approval required. Submit receipt via expense portal.
+- Purchases $100-$500: Manager approval required.
+- Purchases over $500: Requires Finance department approval and PO creation.
+
+4. Submission Requirements
+- All expenses must be submitted within 30 days of incurrence via the SAP Concur expense management system.
+- Original itemized receipts required for all expenses over $25.
+- Expenses submitted after 60 days will be denied except with CFO exception approval.
+
+5. Approval Workflow
+- Under $500: Direct manager approval
+- $500-$2,500: Director-level approval
+- $2,500-$10,000: VP-level approval
+- Over $10,000: CFO approval
+
+6. Non-Reimbursable Expenses
+Personal entertainment, alcohol (except client entertainment), traffic violations, airline upgrades without authorization, spouse/partner travel expenses, personal phone charges exceeding business usage.
+
+Policy Owner: Finance Department — Accounts Payable
+Last Updated: February 15, 2025

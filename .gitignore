@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Generated index (rebuilt by running ingest.py)
+index/
+
+# OS junk
+.DS_Store
+Thumbs.db

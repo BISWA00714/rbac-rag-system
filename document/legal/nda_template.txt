@@ -1,0 +1,47 @@
+CONFIDENTIAL — Legal Department
+Standard Mutual Non-Disclosure Agreement (NDA) Template
+Document ID: LEGAL-NDA-2025-001
+
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement ("Agreement") is entered into as of _______ ("Effective Date") by and between:
+
+Party A: Acme Corporation, a Delaware corporation with offices at 1200 Tech Park Drive, San Jose, CA 95134 ("Company")
+Party B: _______________________ ("Counterparty")
+
+1. DEFINITION OF CONFIDENTIAL INFORMATION
+"Confidential Information" means any non-public, proprietary information disclosed by either party, including but not limited to:
+(a) Trade secrets, inventions, patents, copyrights, and know-how
+(b) Business plans, financial data, customer lists, and pricing strategies
+(c) Technical data, product designs, source code, algorithms, and specifications
+(d) Marketing strategies, sales forecasts, and competitive analyses
+(e) Employee information, compensation data, and organizational plans
+
+2. OBLIGATIONS OF RECEIVING PARTY
+The Receiving Party agrees to:
+(a) Hold Confidential Information in strict confidence using at least the same degree of care used to protect its own confidential information, but no less than reasonable care
+(b) Not disclose Confidential Information to any third party without prior written consent
+(c) Limit access to Confidential Information to employees and contractors with a need-to-know basis who are bound by confidentiality obligations no less restrictive than this Agreement
+(d) Not use Confidential Information for any purpose other than evaluating or pursuing a business relationship between the parties
+
+3. EXCLUSIONS
+Confidential Information does not include information that:
+(a) Is or becomes publicly available through no fault of the Receiving Party
+(b) Was rightfully in the Receiving Party's possession prior to disclosure
+(c) Is independently developed without use of Confidential Information
+(d) Is rightfully obtained from a third party without restriction
+
+4. TERM AND TERMINATION
+This Agreement shall remain in effect for a period of two (2) years from the Effective Date. Obligations of confidentiality shall survive termination for an additional three (3) years.
+
+5. RETURN OF MATERIALS
+Upon termination or request, the Receiving Party shall promptly return or destroy all Confidential Information and certify such destruction in writing.
+
+6. REMEDIES
+The parties acknowledge that breach may cause irreparable harm for which monetary damages are inadequate, and the Disclosing Party shall be entitled to seek equitable relief, including injunction, in addition to other remedies.
+
+7. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of Delaware without regard to conflict of law principles.
+
+Template Approved by: Rachel Foster, General Counsel
+Last Revised: January 10, 2025

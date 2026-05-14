@@ -1,0 +1,67 @@
+CONFIDENTIAL — Legal Department
+Standard Vendor Contract Terms and Conditions
+Document ID: LEGAL-VENDOR-2025-002
+
+MASTER SERVICES AGREEMENT — GENERAL TERMS
+
+1. DEFINITIONS
+"Services" means the professional, technical, or consulting services to be provided by Vendor as described in each Statement of Work (SOW).
+"Deliverables" means all work product, reports, software, documentation, and other materials produced by Vendor under this Agreement.
+"Fees" means the compensation payable to Vendor as specified in the applicable SOW.
+
+2. TERM
+Initial term: 12 months from execution date, with automatic renewal for successive 12-month periods unless either party provides 90 days written notice of non-renewal.
+
+3. PAYMENT TERMS
+- Payment Net 45 from receipt of valid invoice
+- Invoices must reference the applicable SOW number and include detailed time/expense breakdown
+- Late payments accrue interest at 1.5% per month
+- Company may withhold payment for disputed amounts pending resolution
+
+4. INTELLECTUAL PROPERTY
+- All Deliverables are "work made for hire" and owned exclusively by Company
+- Vendor assigns all rights, title, and interest in Deliverables to Company
+- Vendor retains ownership of pre-existing IP ("Vendor Tools") and grants Company a perpetual, royalty-free license to use Vendor Tools embedded in Deliverables
+- Company retains all rights to its pre-existing IP and Confidential Information
+
+5. REPRESENTATIONS AND WARRANTIES
+Vendor represents and warrants that:
+(a) Services will be performed in a professional manner consistent with industry standards
+(b) Deliverables will conform to specifications in the applicable SOW
+(c) Deliverables will not infringe any third-party intellectual property rights
+(d) Vendor has authority to enter into this Agreement and assign IP rights
+(e) Vendor will comply with all applicable laws and regulations
+
+6. INDEMNIFICATION
+Vendor shall defend, indemnify, and hold harmless Company from claims arising from:
+(a) Vendor's breach of this Agreement
+(b) Vendor's negligence or willful misconduct
+(c) Infringement of third-party IP rights by Deliverables
+(d) Vendor's violation of applicable laws
+
+7. LIMITATION OF LIABILITY
+- Neither party liable for indirect, incidental, consequential, or punitive damages
+- Vendor's total liability capped at 2x fees paid in the 12 months preceding the claim
+- Exclusions: IP indemnification, breach of confidentiality, willful misconduct
+
+8. TERMINATION
+- Either party may terminate for material breach with 30 days written notice and cure period
+- Company may terminate for convenience with 30 days written notice; payment due for Services rendered through termination date
+- Upon termination: Vendor delivers all work-in-progress, returns Company materials
+
+9. INSURANCE REQUIREMENTS
+Vendor shall maintain:
+- Commercial General Liability: $2M per occurrence / $5M aggregate
+- Professional Liability (E&O): $3M per occurrence
+- Cyber Liability: $2M (if handling Company data)
+- Workers' Compensation: As required by law
+
+10. DATA SECURITY
+- Vendor must comply with Company's Information Security Policy
+- SOC 2 Type II certification required for vendors handling sensitive data
+- Annual security assessments and penetration testing results to be shared with Company
+- Immediate notification (within 24 hours) of any security incident
+
+Template Version: 3.2
+Approved by: David Park, Associate General Counsel
+Last Revised: December 5, 2024

@@ -1,0 +1,58 @@
+CONFIDENTIAL — Legal Department
+Regulatory Compliance Guidelines
+Document ID: LEGAL-COMP-2025-003
+
+1. OVERVIEW
+Acme Corporation is committed to full compliance with all applicable laws, regulations, and industry standards. This document outlines the compliance framework, key regulations, and employee responsibilities.
+
+2. KEY REGULATORY FRAMEWORKS
+
+2.1 Sarbanes-Oxley Act (SOX)
+- Applies to all financial reporting and internal controls
+- CEO and CFO must certify accuracy of financial statements
+- Internal controls over financial reporting (ICFR) must be tested annually
+- Whistleblower protections: Employees may report concerns to the Ethics Hotline (ext. 4500) without fear of retaliation
+- Document retention: Financial records must be retained for 7 years minimum
+
+2.2 General Data Protection Regulation (GDPR)
+- Applies to all processing of EU residents' personal data
+- Lawful basis required for all data processing activities
+- Data Subject Rights: access, rectification, erasure, portability, restriction, and objection
+- Data Protection Impact Assessments (DPIA) required for high-risk processing
+- Breach notification: 72 hours to supervisory authority, without undue delay to affected individuals
+- Data Protection Officer: Maria Schmidt (dpo@acmecorp.com)
+
+2.3 California Consumer Privacy Act (CCPA/CPRA)
+- Applies to California residents' personal information
+- Right to know, delete, opt-out of sale, and non-discrimination
+- Annual privacy policy updates required
+- Service provider agreements must include CCPA-compliant clauses
+
+2.4 Foreign Corrupt Practices Act (FCPA)
+- Prohibits bribery of foreign officials
+- Accurate books and records requirement
+- All gifts and entertainment to foreign officials must be pre-approved by Legal
+- Third-party due diligence required for agents, consultants, and distributors operating internationally
+
+3. COMPLIANCE TRAINING REQUIREMENTS
+- All employees: Annual general compliance training (due by March 31 each year)
+- Managers: Additional anti-harassment and ethics training (biannual)
+- Finance team: SOX-specific training (annual)
+- Engineering/Product: Data privacy training (annual)
+- Sales: Anti-corruption and export controls training (annual)
+
+4. REPORTING AND INVESTIGATION
+- Ethics Hotline: Available 24/7, anonymous reporting permitted
+- Investigations handled by Internal Audit and Legal
+- Retaliation against good-faith reporters is grounds for immediate termination
+- All investigations documented and retained for 5 years
+
+5. CONSEQUENCES OF NON-COMPLIANCE
+- Disciplinary action up to and including termination
+- Personal civil and criminal liability
+- Corporate fines and penalties
+- Reputational damage
+
+Document Owner: Legal & Compliance Department
+Approved by: Rachel Foster, General Counsel
+Effective Date: February 1, 2025

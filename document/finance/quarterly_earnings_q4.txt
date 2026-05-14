@@ -1,0 +1,35 @@
+CONFIDENTIAL — Finance Department
+Quarterly Earnings Report — Q4 2024
+
+Financial Performance Summary:
+Revenue: $14.2M (up 8.3% YoY)
+Cost of Goods Sold: $6.8M (gross margin: 52.1%)
+Operating Expenses: $5.1M
+EBITDA: $3.9M (EBITDA margin: 27.5%)
+Net Income: $2.3M (net margin: 16.2%)
+
+Revenue Breakdown by Segment:
+- Enterprise Software Licenses: $6.4M (45.1%) — Growth driven by 12 new enterprise contracts worth $3.2M TCV.
+- Professional Services: $4.1M (28.9%) — Implementation backlog stands at $8.7M, representing 6.2 months of revenue.
+- Managed Services & Support: $2.8M (19.7%) — Customer retention rate: 94.3%. Average contract value increased 11% to $142K.
+- Training & Certification: $0.9M (6.3%) — Online training platform launched in October, contributing $340K in Q4.
+
+Key Metrics:
+- Customer Acquisition Cost (CAC): $28,400 (down 7.2% from Q3)
+- Lifetime Value (LTV): $412,000
+- LTV/CAC Ratio: 14.5x
+- Monthly Recurring Revenue (MRR): $3.8M
+- Annual Recurring Revenue (ARR): $45.6M
+- Churn Rate: 1.8% (monthly), down from 2.1% in Q3
+
+Cash Position:
+- Cash & Equivalents: $12.4M
+- Accounts Receivable: $5.7M (DSO: 36 days)
+- Operating Cash Flow: $3.1M
+- Free Cash Flow: $2.2M
+
+Outlook for Q1 2025:
+Management expects revenue between $14.8M and $15.4M, reflecting seasonal strength in enterprise purchasing cycles. Pipeline coverage stands at 3.2x for Q1 targets.
+
+Prepared by: James Liu, Director of Financial Planning & Analysis
+Date: January 28, 2025
